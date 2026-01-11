@@ -1,0 +1,13 @@
+{
+  "name": "prompt-structure-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-click scaffolding scripts for the Prompt Structure Kit.",
+  "scripts": {
+    "add:feature": "node scripts/add-feature.mjs",
+    "add:feature:ask": "node scripts/add-feature.mjs --ask",
+    "add:log": "node scripts/new-log-entry.mjs",
+    "postinstall": "echo '\u2705 Prompt Structure Kit scripts ready.'"
+  }
+}

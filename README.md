@@ -21,3 +21,37 @@ Quickstart:
 
 — Created by **Terry Carson / CPIprint**
 
+
+
+---
+
+## ⚙️ One‑Click Scripts
+
+Install deps (Node 18+):
+```bash
+npm install
+```
+
+Add a new feature folder from the template:
+```bash
+npm run add:feature "login"
+# or interactive:
+npm run add:feature:ask
+```
+
+Append a log entry:
+```bash
+npm run add:log decisions "Choose auth strategy"
+npm run add:log implementation "Add /api/login route"
+npm run add:log validation "Auth smoke tests"
+npm run add:log context "Enable RLS for notes"
+npm run add:log ai "LLM pairing session"
+npm run add:log bug "Null pointer on /api/notes"
+```
+
+Shell wrappers:
+```bash
+./scripts/add-feature.sh "profile"
+# Windows PowerShell
+./scripts/add-feature.ps1 -Name "profile"
+```
