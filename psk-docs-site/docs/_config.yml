@@ -1,0 +1,16 @@
+title: "Prompt Structure Kit"
+description: "Documentation is Memory for the LLM — a 4-layer framework for AI-assisted development."
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+show_excerpts: false
+minima:
+  social_links:
+    - { platform: x, user_url: "https://x.com/mrterrycarson" }
+header_pages:
+  - getting-started.md
+  - guide/prompting.md
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
